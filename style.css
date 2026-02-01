@@ -1,4 +1,4 @@
-/* General Reset */
+/* Reset */
 * {
   margin: 0;
   padding: 0;
@@ -17,29 +17,31 @@ header {
   background: #222;
   padding: 15px 50px;
 }
+
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
+
 .logo {
   color: #00adb5;
   font-size: 1.6rem;
   font-weight: bold;
 }
+
 .nav-links {
   list-style: none;
   display: flex;
+  gap: 20px;
 }
-.nav-links li {
-  margin-left: 20px;
-}
+
 .nav-links a {
   color: #fff;
   text-decoration: none;
   font-weight: 500;
-  transition: color 0.3s;
 }
+
 .nav-links a:hover {
   color: #00adb5;
 }
@@ -51,6 +53,7 @@ header {
   background: linear-gradient(135deg, #00adb5, #393e46);
   color: #fff;
 }
+
 .profile-pic {
   width: 140px;
   height: 140px;
@@ -58,44 +61,48 @@ header {
   border: 4px solid #fff;
   margin-bottom: 20px;
 }
+
 .hero h2 {
   font-size: 2.5rem;
 }
+
 .hero h2 span {
   color: yellow;
 }
+
 .hero p {
   margin: 15px 0;
   font-size: 1.2rem;
 }
+
 .btn {
   display: inline-block;
   padding: 12px 25px;
   background: yellow;
   color: #222;
   border-radius: 30px;
-  margin-top: 20px;
   text-decoration: none;
   font-weight: bold;
-  transition: transform 0.3s, background 0.3s;
-}
-.btn:hover {
-  transform: scale(1.05);
-  background: #ffeb3b;
 }
 
 /* Sections */
-.about, .skills, .projects, .certifications, .contact {
+.about,
+.skills,
+.projects,
+.certifications,
+.contact {
   padding: 60px 120px;
   text-align: center;
 }
+
 h2 {
   margin-bottom: 20px;
   color: #00adb5;
 }
 
-/* Card */
-.card {
+/* Cards */
+.card,
+.contact-info {
   max-width: 700px;
   margin: auto;
   background: #fff;
@@ -111,17 +118,12 @@ h2 {
   flex-wrap: wrap;
   gap: 15px;
 }
+
 .skill-card {
   background: #fff;
   padding: 15px 25px;
   border-radius: 10px;
   box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-  transition: transform 0.3s;
-}
-.skill-card:hover {
-  transform: translateY(-5px);
-  background: #00adb5;
-  color: #fff;
 }
 
 /* Projects */
@@ -130,22 +132,18 @@ h2 {
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 20px;
 }
+
 .project-card {
   background: #fff;
   padding: 20px;
   border-radius: 10px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  transition: transform 0.3s;
 }
-.project-card:hover {
-  transform: translateY(-8px);
-  background: #e0f7fa;
-}
-.project-card .role {
+
+.role {
   display: block;
   margin-top: 8px;
   font-size: 0.9rem;
-  color: #555;
 }
 
 /* Certifications */
@@ -155,6 +153,7 @@ h2 {
   margin: auto;
   text-align: left;
 }
+
 .certifications li {
   background: #fff;
   margin: 8px 0;
@@ -163,28 +162,54 @@ h2 {
   box-shadow: 0 2px 6px rgba(0,0,0,0.1);
 }
 
-/* Contact */
-.contact-info {
-  max-width: 500px;
-  margin: auto;
-  background: #fff;
-  padding: 20px;
-  border-radius: 10px;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-}
-.contact a {
-  color: #00adb5;
-  text-decoration: none;
-}
-.contact a:hover {
-  text-decoration: underline;
-}
-
 /* Footer */
 footer {
   background: #222;
   color: #fff;
   text-align: center;
   padding: 15px;
-  margin-top: 30px;
+}
+
+/* ================= MOBILE FIX ================= */
+@media (max-width: 768px) {
+
+  header {
+    padding: 15px 20px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .about,
+  .skills,
+  .projects,
+  .certifications,
+  .contact {
+    padding: 40px 20px;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .profile-pic {
+    width: 110px;
+    height: 110px;
+  }
+
+  .card,
+  .contact-info {
+    width: 100%;
+  }
 }
